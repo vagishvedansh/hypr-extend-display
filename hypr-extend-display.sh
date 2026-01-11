@@ -7,9 +7,9 @@
 #   Description: Use your phone/tablet as an extended display in Hyprland
 #                using USB tethering and VNC streaming
 #
-#   Author: vagish_arch
+#   Author: vagishvedansh
 #   License: MIT
-#   Repository: https://github.com/YOUR_USERNAME/hypr-extend-display
+#   Repository: https://github.com/vagishvedansh/hypr-extend-display
 #
 #===============================================================================
 

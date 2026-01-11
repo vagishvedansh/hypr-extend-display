@@ -54,7 +54,7 @@
 sudo pacman -S wayvnc wlr-randr
 
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/hypr-extend-display.git
+git clone https://github.com/vagishvedansh/hypr-extend-display.git
 cd hypr-extend-display
 
 # Make the script executable
@@ -83,7 +83,7 @@ sudo cp hypr-extend-display.sh /usr/local/bin/hypr-extend-display
 
    ```bash
    # Download the script
-   curl -O https://raw.githubusercontent.com/YOUR_USERNAME/hypr-extend-display/main/hypr-extend-display.sh
+   curl -O https://raw.githubusercontent.com/vagishvedansh/hypr-extend-display/main/hypr-extend-display.sh
    
    # Make executable
    chmod +x hypr-extend-display.sh
